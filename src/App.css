@@ -36,3 +36,42 @@
     transform: rotate(360deg);
   }
 }
+/* src/App.css */
+.app-container {
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+.app-container.light {
+  background-color: white;
+  color: black;
+}
+
+.app-container.dark {
+  background-color: #121212;
+  color: white;
+}
+
+.toggle-button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #3c1010;
+  color: rgb(0, 0, 0);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.toggle-button:hover {
+  background-color: #0056b3;
+}
+.light-theme {
+  background-color: white;
+  color: black;
+}
+
+.dark-theme {
+  background-color: #121212;
+  color: white;
+}
+
